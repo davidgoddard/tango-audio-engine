@@ -51,8 +51,8 @@ The development evaluation used grouped held-out predictions on the original col
 
 | Evaluation subset | Recordings | Correct automatic suggestions | Review | Incorrect automatic suggestions |
 |---|---:|---:|---:|---:|
-| Traditional DTOTY subset | 877 | 863 | 14 | 0 |
-| Wider development collection (includes DTOTY) | 2,600 | 2,427 | 126 | 47 |
+| Traditional tango subset | 877 | 863 | 14 | 0 |
+| Wider development collection (includes traditional subset) | 2,600 | 2,427 | 126 | 47 |
 
 These are development-collection results, not an independent external benchmark. Historical model-development overlap may affect the estimates. Zero observed errors in one subset does not imply zero future errors. The engine does not determine whether arbitrary music is suitable for dancing.
 
