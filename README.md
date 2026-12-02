@@ -74,7 +74,7 @@ Consult the Tanda Forge repository for integration availability and configuratio
 
 The first planned release is v0.52.0, for macOS Apple Silicon and Intel, Windows x64, Linux x64 and Linux ARM64. Check the [release page](https://github.com/davidgoddard/tango-audio-engine/releases) for available packages and SHA-256 checksums.
 
-Extract the matching archive. Run the executable with `--version` to check installation. File analysis requires separately installed FFmpeg. No Rust, Node.js or Python is required at runtime.
+Extract the matching archive. Run the executable with `--version` to check installation. File analysis requires FFmpeg. **Tanda Forge already provides FFmpeg, so no separate FFmpeg download or installation is required when using the engine through Tanda Forge.** For standalone file analysis, supply an existing FFmpeg executable or install FFmpeg separately. No Rust, Node.js or Python is required at runtime.
 
 ```sh
 ./tango-audio-engine song.mp3 --policy cap-5 --ffmpeg ffmpeg
